@@ -31,12 +31,15 @@ behind it.
 Clone this repository as `MercuryRCC`, beside `MercuryCore` (see its README),
 and unpack the AyaEX server archive from the
 [AyaEX releases](https://github.com/AyaEX-PUBLIC/AyaEX/releases) into
-`aya-dev` beside both. You need Go, and Docker for the gameserver image.
+`aya-dev` beside both: `AyaEX-Server-linux-x64` for x86-64 machines,
+`AyaEX-Server-linux-arm64` for 64-bit Arm ones. You need Go, and Docker for
+the gameserver image.
 
 1. Copy `Proxy/.env.example` to `Proxy/.env` and `Orbiter/.env.example` to
    `Orbiter/.env`, then fill them in:
    - `RCC_EXE` and the `--contentPath` in `RCC_ARGS` are absolute paths to
-     your `aya-dev` folder.
+     your `aya-dev` folder. The arm64 archive's server is
+     `aya-dev/build/arm64-linux-rel/bin/Aya.Server`.
    - `RCC_KEY` and `--httpAccessKey` are the site's `RCC_KEY` and `ASSET_KEY`.
      `GAMESERVER_KEY` is the site's too, and `PROXY_KEY` must be the same in
      both files.
